@@ -1,0 +1,50 @@
+{
+  "name": "quran-app-monorepo",
+  "version": "1.0.0",
+  "description": "A comprehensive Quran application monorepo showcasing multiple backend implementations (REST, GraphQL, Apollo) with different databases (MongoDB, MySQL, Sequelize ORM)",
+  "private": true,
+  "workspaces": [
+    "backends/*",
+    "frontend/*"
+  ],
+  "scripts": {
+    "install:all": "npm install && npm install --workspaces",
+    "dev:rest-mongodb": "npm run dev --workspace=backends/rest-mongodb",
+    "dev:rest-mysql": "npm run dev --workspace=backends/rest-mysql",
+    "dev:rest-sequelize": "npm run dev --workspace=backends/rest-sequelize",
+    "dev:graphql-express": "npm run dev --workspace=backends/graphql-express",
+    "dev:graphql-apollo": "npm run dev --workspace=backends/graphql-apollo",
+    "dev:frontend-basic": "npm run dev --workspace=frontend/basic",
+    "dev:frontend-apollo": "npm run dev --workspace=frontend/apollo",
+    "start:rest-mongodb": "npm start --workspace=backends/rest-mongodb",
+    "start:rest-mysql": "npm start --workspace=backends/rest-mysql",
+    "start:rest-sequelize": "npm start --workspace=backends/rest-sequelize",
+    "start:graphql-express": "npm start --workspace=backends/graphql-express",
+    "start:graphql-apollo": "npm start --workspace=backends/graphql-apollo",
+    "clean": "rm -rf node_modules backends/*/node_modules frontend/*/node_modules",
+    "clean:builds": "rm -rf backends/*/build frontend/*/build"
+  },
+  "keywords": [
+    "quran",
+    "rest-api",
+    "graphql",
+    "apollo",
+    "mongodb",
+    "mysql",
+    "sequelize",
+    "express",
+    "react",
+    "monorepo",
+    "learning-project"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=7.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/quran-app-monorepo"
+  }
+}
